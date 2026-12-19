@@ -1,0 +1,8 @@
+Java Programming|John Smith|Programming|true|
+Data Structures|Ali Hassan|Data Structures|true|
+Human-Computer Interaction|Sara Ahmed|HCI|true|
+Database Systems|Omar Khalid|Databases|true|
+Software Engineering|Noor Al-Din|Software Engineering|true|
+Computer Networks|Layla Kareem|Networks|true|
+Artificial Intelligence|Zaid Mansoor|AI|true|
+mary|mary|General CS|true|

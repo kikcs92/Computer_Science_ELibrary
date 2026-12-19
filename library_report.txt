@@ -1,0 +1,18 @@
+=== Computer Science E-Library Report ===
+Generated Date: 2026-12-15
+Total Books: 8
+Available Books: 8
+Borrowed Books: 0
+Reserved Books: 0
+Active Borrow Records: 0
+Occupancy Rate: 0.0%
+
+--- Books Catalog ---
+Java Programming | Author: John Smith | Category: Programming | Status: Available | Rating: No ratings
+Data Structures | Author: Ali Hassan | Category: Data Structures | Status: Available | Rating: No ratings
+Human-Computer Interaction | Author: Sara Ahmed | Category: HCI | Status: Available | Rating: No ratings
+Database Systems | Author: Omar Khalid | Category: Databases | Status: Available | Rating: No ratings
+Software Engineering | Author: Noor Al-Din | Category: Software Engineering | Status: Available | Rating: No ratings
+Computer Networks | Author: Layla Kareem | Category: Networks | Status: Available | Rating: No ratings
+Artificial Intelligence | Author: Zaid Mansoor | Category: AI | Status: Available | Rating: No ratings
+mary | Author: mary | Category: General CS | Status: Available | Rating: No ratings
